@@ -4,7 +4,7 @@ This repository is the canonical source for [planban.ai](https://planban.ai/). T
 
 ## Local development
 
-Use Node.js 22.12 or later.
+Use Node.js 24 as in CI, or Node.js 22.19 or later in the 22.x series. The website deployment tool requires at least 22.19. This does not change the Planban plugin requirements.
 
 ```sh
 npm ci
