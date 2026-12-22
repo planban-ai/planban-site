@@ -2,16 +2,16 @@
 title: "Planban FAQ"
 description: "Answers to common questions about Planban: accounts, supported agents, where data is stored, licence, offline use, other MCP hosts, and how to install."
 path: /
-updated: 2026-10-15
+updated: 2026-12-22
 ---
 
 ## What is Planban?
 
-Planban is a Kanban board for you and your agents: ideas, to-dos, specs and plans for the whole project, in one place. It installs as a plugin in Codex and Claude Code, and your agents read it, work from it and keep it up to date. You own intent, priority, and acceptance. It is free on your computer; take a board online when you want to share it.
+Planban is a Kanban board for you and your agents: ideas, to-dos, specs and plans for the whole project, in one place. It installs as a plugin in Codex and Claude Code, and your agents read it, work from it and keep it up to date. You own intent, priority, and acceptance. It is free on your computer; if you already have an online account, you can also take a board online to share it.
 
 ## Do I need an account?
 
-No. Planban works on your computer with no account. You only need a free account to take a board online: to share it, use it on another device, or connect ChatGPT or Claude.
+No. Planban works on your computer with no account. Only online boards need one, and new online accounts are closed. If you already have an account, it keeps working.
 
 ## Which agents does it work with?
 
@@ -23,7 +23,7 @@ Boards on your computer stay there. Live board state lives under `~/.planban`, s
 
 ## Is Planban free and open source?
 
-Yes. Planban's local core is open source under the MIT licence, and the code is on GitHub at planban-ai/planban. It is not published on npm; you install it from GitHub as a plugin. Online boards are free too.
+Yes. Planban's local core is open source under the MIT licence, and the code is on GitHub at planban-ai/planban. It is not published on npm; you install it from GitHub as a plugin. Online boards are free too, for people who already have an account.
 
 ## Does it replace Linear, Jira, or Trello?
 

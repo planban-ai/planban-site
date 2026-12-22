@@ -223,7 +223,7 @@ const hostPlatforms = [{
   icon: <span className="pb-platform-text-icon" aria-hidden="true">MCP</span>
 }, {
   title: "Online boards",
-  status: "Available",
+  status: "Existing accounts",
   tone: "neutral",
   copy: "ChatGPT and claude.ai connect at app.planban.ai/mcp. Local boards stay complete and need no account.",
   icon: <GlobeIcon />
@@ -1040,7 +1040,7 @@ export const PlanbanPublicWebsite = ({
           <div className="pb-future-heading">
             <p className="pb-kicker">Online boards</p>
             <h2 id="online-title">Share a board, or take it with you.</h2>
-            <p>Planban works on your computer with no account. When you want more, take one board online with a free account.</p>
+            <p>Planban works on your computer with no account. If you already have an online account, you can also take a board online.</p>
           </div>
           <div className="pb-online-grid">
             {onlineBoardReasons.map(reason => <article key={reason.title} className="pb-info-card glass">
@@ -1048,8 +1048,8 @@ export const PlanbanPublicWebsite = ({
                 <span>{reason.copy}</span>
               </article>)}
           </div>
-          <a className="pb-button pb-online-signup" href={planbanSignInUrl}>Sign up for online boards</a>
-          <p className="pb-online-note">Your other boards stay on your computer. You can bring an online board back at any time.</p>
+          <a className="pb-button pb-online-signup" href={planbanSignInUrl}>Log in to online boards</a>
+          <p className="pb-online-note">New online accounts are closed. You can bring an online board back to your computer at any time.</p>
         </section>
 
         <section id="future" className="pb-future-full pb-band-neutral">
