@@ -355,7 +355,7 @@ const PrivacyPolicyPage = ({
       <section className="pb-privacy-shell glass">
         <p className="pb-kicker">Privacy</p>
         <h1>Privacy policy</h1>
-        <p className="pb-privacy-updated">Last updated: 15 October 2026</p>
+        <p className="pb-privacy-updated">Last updated: 22 December 2026</p>
         <div className="pb-privacy-content">
           <section>
             <h2>What Planban collects</h2>
@@ -372,7 +372,7 @@ const PrivacyPolicyPage = ({
           </section>
           <section>
             <h2>Accounts and Online Boards</h2>
-            <p>You need an account only to take a board online, or to open one that someone has shared with you. Online boards are served at app.planban.ai through Cloudflare. Online boards and the account data Planban keeps are stored in the EU, in Ireland, by <a href="https://www.convex.dev">Convex</a>, which runs Planban's online service.</p>
+            <p>You need an account only to take a board online, or to open one that someone has shared with you. New accounts are closed; existing accounts keep working. Online boards are served at app.planban.ai through Cloudflare. Online boards and the account data Planban keeps are stored in the EU, in Ireland, by <a href="https://www.convex.dev">Convex</a>, which runs Planban's online service.</p>
             <p><strong>Your account.</strong> Sign-in is handled by <a href="https://clerk.com">Clerk</a>, with GitHub or a code sent to your email address. Planban keeps the name, picture and email address from your sign-in account so that people on boards you share can see who you are. Read <a href="https://clerk.com/legal/privacy">Clerk's privacy policy</a> for how Clerk handles sign-in data.</p>
             <p><strong>Online board content.</strong> When you take a board online, its Items, Groups, Specs, Plans and history move to the online service, and your computer keeps a backup copy. Boards hold text only. Only the people on a board, and the apps and agents they connect within what they allow, can see it.</p>
             <p><strong>History.</strong> Every change to an online board records who made it, whether it was them or their agent, and which app it came through.</p>
