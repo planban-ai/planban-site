@@ -865,6 +865,10 @@ export const PlanbanPublicWebsite = ({
       </header>
 
       <main id="top">
+        <aside className="pb-legacy-notice glass" aria-label="Planban's support status">
+          <p><strong>Planban is no longer actively supported.</strong> It still works, and it's still free on your computer with no account. If you already use online boards, they keep running. New online accounts are closed.</p>
+          <a href="/docs/online-boards/#is-planban-still-supported">What this means, and how to bring a board back</a>
+        </aside>
         <section className="pb-hero pb-band-neutral" data-ascii-zone="true">
           <div className="pb-hero-copy">
             <h1>

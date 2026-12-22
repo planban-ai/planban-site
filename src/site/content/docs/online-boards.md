@@ -1,8 +1,8 @@
 ---
 title: "Online boards | Planban docs"
-description: "Take a Planban board online to share it, open it in any browser or on your phone at app.planban.ai, connect ChatGPT and claude.ai, and bring it back to your computer at any time."
+description: "How Planban online boards work for people who already have an account, and how to bring a board back to your computer. New online accounts are closed."
 path: /docs/online-boards/
-updated: 2026-10-15
+updated: 2026-12-22
 sources: release/notes/v2.0.0.md (origin/release/v2.0.0); src/cli.ts (online commands); online/README.md; online/service/convex/schema.ts (invites, members, connections); online/service/convex/transfers.ts (fence); Spec: explore-hosted-planban-web-app (points 2, 6, 7, 9, 15, 16)
 ---
 
@@ -10,11 +10,26 @@ sources: release/notes/v2.0.0.md (origin/release/v2.0.0); src/cli.ts (online com
 
 An online board is a Planban board that lives in your Planban account at app.planban.ai instead of on your computer, so you can share it, open it in any browser or on your phone, and connect ChatGPT and claude.ai to it.
 
-Online boards arrived in Planban v2.0.0. Boards on your computer stay exactly as they are, free and with no account. Nothing about a local board is sent anywhere unless you take that board online, and you choose one board at a time.
+## Is Planban still supported?
+
+**Planban is no longer actively supported.** It still works, but we're not adding new features, and we can't promise support or replies. We may still fix serious security or data problems.
+
+**What still works**
+
+- Planban on your computer, free and with no account.
+- Online boards, if you already have an online account. You can sign in, use your boards and connect your agents as before.
+
+**What has stopped**
+
+- New online accounts are closed. That includes people invited to a board who don't have an account yet.
+
+You can keep your boards online, or [bring them back to your computer](#how-do-i-bring-a-board-back-to-my-computer) whenever you like. If online boards ever close, we'll tell you first and give you time to bring your boards back.
+
+Boards on your computer stay exactly as they are. Nothing about a local board is sent anywhere unless you take that board online, and you choose one board at a time.
 
 ## How do I take a board online?
 
-Open the board on your computer and choose **Board settings**, then **Take online**, or ask your agent to do it. You need a free Planban account, and you log in with GitHub or an email code.
+Open the board on your computer and choose **Board settings**, then **Take online**, or ask your agent to do it. You need an existing Planban online account, and you log in with GitHub or an email code. New accounts are closed.
 
 The whole board moves to your account: its Items, Groups, Specs, Plans and history. Your computer keeps a backup copy. Afterwards the board on your computer shows an **Open on the web** link in the board menu and in Board settings.
 
@@ -24,9 +39,19 @@ You can also start a new, empty online board on the web, from **Your boards**.
 
 ## How do I bring a board back to my computer?
 
-In the Planban app on your computer, choose **Take local** in Board settings, or run `planban online take-local` in the project. The board comes back to your computer with its full history. Only the board's owner can take it online or bring it back, from their own signed-in computer. Connected apps and access keys cannot do it.
+Open the board in the Planban app on your computer, choose **Board settings**, then **Take local**, or ask your agent to do it. The board comes back to your computer with its full history. Only the board's owner can take it online or bring it back, from their own signed-in computer. Connected apps and access keys cannot do it.
 
 On a shared board, everyone else, and their agents, lose access when you bring it back, and Planban asks you to confirm who that is first. The online copy stays in your account as a read-only copy, for you alone, until you delete it. To delete it for good, open it on the web page and choose **Delete online copy** in Board settings. The board on your computer is not affected.
+
+**If you've only used the board in a browser,** connect it to a folder on your computer first. The web page can't do this part. [Install Planban](/docs/), then ask your agent to connect the board and take it local, or run the commands below yourself, after setting `PLANBAN_ROOT` as the [CLI reference](/docs/cli/#how-do-i-run-the-cli) shows. `<board>` is the last part of the board's web address, and the folder should be an empty one, or a project that has no Planban board yet:
+
+```sh
+node "$PLANBAN_ROOT/bin/planban.mjs" online login https://app.planban.ai
+node "$PLANBAN_ROOT/bin/planban.mjs" online attach https://app.planban.ai <board> --cwd /path/to/project
+node "$PLANBAN_ROOT/bin/planban.mjs" online take-local --cwd /path/to/project
+```
+
+On a shared board, the last command names the people who would lose access and stops. Add `--remove-others` to go ahead.
 
 ## How do I invite people?
 
@@ -36,7 +61,7 @@ On an online board, the owner invites people as **editors** or **viewers**, by e
 - **Viewers** can read everything and change nothing.
 - **The owner** is the only person who invites people, changes roles, and takes the board online or back.
 
-Invited people need nothing installed. The invitation leads them to sign in and then straight to the board in their browser. Invitations waiting for someone appear at the top of their **Your boards** page.
+Invited people need nothing installed, but they do need an existing Planban online account, because new accounts are closed. The invitation leads them to sign in and then straight to the board in their browser. Invitations waiting for someone appear at the top of their **Your boards** page.
 
 ## What can each person's agents do?
 
@@ -86,7 +111,7 @@ A browser stays signed in for at most 7 days. Signing out, or cutting a browser 
 
 ## What does it cost, and what are the limits?
 
-Online boards are free at launch, with usage limits that protect the service:
+Online boards are free for people who already have an account, with usage limits that protect the service:
 
 - An online board holds up to 256 MB of text, history included.
 - Each account can make up to 5,000 changes a day.
