@@ -126,7 +126,7 @@ const underHoodItems = [{
 }] as const;
 const onlineBoardReasons = [{
   title: "Work together",
-  copy: "Invite editors or viewers by email or link. They need nothing installed, and each person chooses what their own agents may do."
+  copy: "Invite editors or viewers who already have a Planban account. They need nothing installed, and each person chooses what their own agents may do."
 }, {
   title: "Use any device",
   copy: "Open your board in any browser, on another computer or your phone, and see changes as they happen."
