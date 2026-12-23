@@ -2,7 +2,7 @@
 title: "Kanban board for Codex | Planban"
 description: "Planban is a local-first, agent-native Kanban board that installs as a Codex plugin. Codex keeps the plan current; you see the whole project."
 path: /codex/
-updated: 2026-10-15
+updated: 2026-12-22
 ---
 
 # Kanban board for Codex
@@ -77,13 +77,15 @@ Yes. Any host that can run a local stdio MCP server can use the same Planban too
 
 ## What is not supported yet?
 
-Online boards arrived in Planban 2.0: see [Online boards](/docs/online-boards/) to share a board or open it in a browser, and Local Mode stays a permanent choice.
+New online accounts are closed. If you already have one, see [Online boards](/docs/online-boards/) to share a board or open it in a browser. Boards on your computer need no account.
 
 The board opens beside the thread in the Codex desktop app, which provides the in-app browser, and beside the session in the Claude Code desktop app's browser pane. Other hosts get the board as a link to open in your browser.
 
 Planban is built for one person, or a small team sharing an online board, directing project work with agents. If you need a team project-management suite with sprints and reporting, Planban is not the right choice.
 
 ## Where can I get help?
+
+Planban is no longer actively supported, so we can't promise a reply.
 
 Use the feedback button in the board toolbar. Codex drafts a GitHub issue from your note and checks existing issues first. Nothing is filed publicly until you have reviewed it.
 

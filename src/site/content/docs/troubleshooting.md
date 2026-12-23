@@ -2,7 +2,7 @@
 title: "Troubleshooting Planban | Planban docs"
 description: "Fixes for common Planban problems: missing tools, runtime not found, a project that is not set up, a busy port, the launch log, the board not opening, and stale plugins."
 path: /docs/troubleshooting/
-updated: 2026-09-30
+updated: 2026-12-22
 sources: plugins/planban/scripts/runtime-root.mjs; plugins/planban/scripts/start-planban-mcp.mjs; src/core/storage.ts (loadState); plugins/planban/scripts/project-dir.mjs; plugins/planban/scripts/launch-planban.mjs (port and stale-process messages, --port, launchLogPath); plugins/planban/mcp/server.mjs (launchBoard); plugins/planban/.mcp.json; README.md (Manual Install, Install With Claude Code details, Feedback With Codex); plugins/planban/skills/pb/SKILL.md; plugins/planban/skills/planban-feedback/SKILL.md; src/web/main.tsx (feedback dialog, More Board actions menu); src/server/server.ts (polling); SUPPORT.md; SECURITY.md; .github/ISSUE_TEMPLATE/
 ---
 
@@ -86,6 +86,8 @@ Claude Code runs the plugin from its plugin cache, which it refreshes only when 
 On Windows, Planban watches its planning folder by polling once a second instead of using native file watching, which can fail with permission errors. Changes from an agent can take a moment to appear on the board, but they stay live. To use polling on other platforms too, set `CHOKIDAR_USEPOLLING=1` for the Planban server.
 
 ## How do I report a bug or send feedback?
+
+Planban is no longer actively supported, so we can't promise a reply. You can still report a problem.
 
 Run `/planban-feedback` in Codex or `/planban:planban-feedback` in Claude Code, and describe what happened. The agent uses the conversation you have already had, checks your Planban version and install, searches existing issues and recent fixes, and recommends one route: a comment on a matching issue, a new issue, or updating first. It shows you the exact text and destination, and posts nothing until you approve. It recommends a pull request only when a fix has already been made and verified.
 

@@ -2,7 +2,7 @@
 title: "Planban CLI reference | Planban docs"
 description: "Every Planban CLI command in v2.0.0: how to run the CLI from your marketplace folder, the shared options, and the commands for boards, Items, documents, online boards, updates and recovery."
 path: /docs/cli/
-updated: 2026-10-15
+updated: 2026-12-22
 sources: src/cli.ts; bin/planban.mjs; package.json (bin, scripts.planban); src/core/protocol.ts (CLI fallback line); plugins/planban/skills/planban/references/planban-protocol.md (CLI examples); plugins/planban/skills/planban-create/SKILL.md; README.md (Manual Install, Install With Claude Code details); src/core/storage.ts; src/core/registry.ts; src/core/updatePreflight.ts; src/core/updateRunner.ts; src/cli.ts and src/core/online/login.ts (origin/release/v2.0.0); README.md (Online Boards, Local Storage; origin/release/v2.0.0); release/notes/v1.1.7.md; release/notes/v2.0.0.md
 ---
 
@@ -136,7 +136,7 @@ If a file of the same name already exists in the destination, the move is refuse
 
 ## Which commands work with online boards?
 
-The `online` commands sign this computer in to Planban and move boards between your computer and app.planban.ai. Most take the service address, `https://app.planban.ai`, and the ones about one board take `--cwd` for its project. See [Online boards](/docs/online-boards/) for what an online board is and how sharing works.
+New online accounts are closed, so these commands need a Planban account you already have. The `online` commands sign this computer in to Planban and move boards between your computer and app.planban.ai. Most take the service address, `https://app.planban.ai`, and the ones about one board take `--cwd` for its project. See [Online boards](/docs/online-boards/) for what an online board is and how sharing works.
 
 Sign in and manage access:
 

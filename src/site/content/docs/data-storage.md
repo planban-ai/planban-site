@@ -2,7 +2,7 @@
 title: "Where Planban stores your data | Planban docs"
 description: "What Planban keeps in your project's .planban/ folder and in ~/.planban on your machine, whether to commit it, how much history it keeps, and what it uploads only when you take a board online."
 path: /docs/data-storage/
-updated: 2026-10-15
+updated: 2026-12-22
 sources: README.md (Local Storage, Updates); src/core/paths.ts; src/core/storage.ts (initializeProject, appendEvent); src/core/protocol.ts (buildAgentContext); src/core/demo.ts; src/core/history.ts (HISTORY_RETENTION, pruneHistory, resolveHistoryDoc); src/core/registry.ts (deleteBoard, duplicateBoard, archiveBoard); src/core/types.ts (PlanbanProjectManifest); src/core/version.ts; src/server/server.ts (listen, fetchLatestUpdateManifest); plugins/planban/scripts/launch-planban.mjs (launchLogPath); .gitignore
 ---
 
@@ -54,7 +54,7 @@ Planban always keeps the latest 100 versions, whatever their age. Beyond those, 
 
 ## Does Planban upload any of my data?
 
-Not unless you take a board online. Your local boards, Items, Specs, Plans and history stay on your machine. A board you take online moves to your Planban account at app.planban.ai, where only the people you invite, and the apps they connect, can see it. See [Online boards](/docs/online-boards/) and the [privacy policy](/privacy/).
+Not unless you take a board online. Your local boards, Items, Specs, Plans and history stay on your machine. New online accounts are closed, so this needs an account you already have. A board you take online moves to your Planban account at app.planban.ai, where only the people you invite, and the apps they connect, can see it. See [Online boards](/docs/online-boards/) and the [privacy policy](/privacy/).
 
 While a board is open, Planban checks public version metadata on GitHub to see whether an update is available. That request fetches a small public file and sends no board contents, repository paths, logs or project details. See [Update Planban](/docs/updating/#what-does-the-update-check-send-to-github).
 

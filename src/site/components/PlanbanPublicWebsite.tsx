@@ -126,7 +126,7 @@ const underHoodItems = [{
 }] as const;
 const onlineBoardReasons = [{
   title: "Work together",
-  copy: "Invite editors or viewers by email or link. They need nothing installed, and each person chooses what their own agents may do."
+  copy: "Invite editors or viewers who already have a Planban account. They need nothing installed, and each person chooses what their own agents may do."
 }, {
   title: "Use any device",
   copy: "Open your board in any browser, on another computer or your phone, and see changes as they happen."
@@ -223,7 +223,7 @@ const hostPlatforms = [{
   icon: <span className="pb-platform-text-icon" aria-hidden="true">MCP</span>
 }, {
   title: "Online boards",
-  status: "Available",
+  status: "Existing accounts",
   tone: "neutral",
   copy: "ChatGPT and claude.ai connect at app.planban.ai/mcp. Local boards stay complete and need no account.",
   icon: <GlobeIcon />
@@ -355,7 +355,7 @@ const PrivacyPolicyPage = ({
       <section className="pb-privacy-shell glass">
         <p className="pb-kicker">Privacy</p>
         <h1>Privacy policy</h1>
-        <p className="pb-privacy-updated">Last updated: 15 October 2026</p>
+        <p className="pb-privacy-updated">Last updated: 22 December 2026</p>
         <div className="pb-privacy-content">
           <section>
             <h2>What Planban collects</h2>
@@ -372,7 +372,7 @@ const PrivacyPolicyPage = ({
           </section>
           <section>
             <h2>Accounts and Online Boards</h2>
-            <p>You need an account only to take a board online, or to open one that someone has shared with you. Online boards are served at app.planban.ai through Cloudflare. Online boards and the account data Planban keeps are stored in the EU, in Ireland, by <a href="https://www.convex.dev">Convex</a>, which runs Planban's online service.</p>
+            <p>You need an account only to take a board online, or to open one that someone has shared with you. New accounts are closed; existing accounts keep working. Online boards are served at app.planban.ai through Cloudflare. Online boards and the account data Planban keeps are stored in the EU, in Ireland, by <a href="https://www.convex.dev">Convex</a>, which runs Planban's online service.</p>
             <p><strong>Your account.</strong> Sign-in is handled by <a href="https://clerk.com">Clerk</a>, with GitHub or a code sent to your email address. Planban keeps the name, picture and email address from your sign-in account so that people on boards you share can see who you are. Read <a href="https://clerk.com/legal/privacy">Clerk's privacy policy</a> for how Clerk handles sign-in data.</p>
             <p><strong>Online board content.</strong> When you take a board online, its Items, Groups, Specs, Plans and history move to the online service, and your computer keeps a backup copy. Boards hold text only. Only the people on a board, and the apps and agents they connect within what they allow, can see it.</p>
             <p><strong>History.</strong> Every change to an online board records who made it, whether it was them or their agent, and which app it came through.</p>
@@ -865,6 +865,10 @@ export const PlanbanPublicWebsite = ({
       </header>
 
       <main id="top">
+        <aside className="pb-legacy-notice glass" aria-label="Planban's support status">
+          <p><strong>Planban is no longer actively supported.</strong> It still works, and it's still free on your computer with no account. If you already use online boards, they keep running. New online accounts are closed.</p>
+          <a href="/docs/online-boards/#is-planban-still-supported">What this means, and how to bring a board back</a>
+        </aside>
         <section className="pb-hero pb-band-neutral" data-ascii-zone="true">
           <div className="pb-hero-copy">
             <h1>
@@ -1036,7 +1040,7 @@ export const PlanbanPublicWebsite = ({
           <div className="pb-future-heading">
             <p className="pb-kicker">Online boards</p>
             <h2 id="online-title">Share a board, or take it with you.</h2>
-            <p>Planban works on your computer with no account. When you want more, take one board online with a free account.</p>
+            <p>Planban works on your computer with no account. If you already have an online account, you can also take a board online.</p>
           </div>
           <div className="pb-online-grid">
             {onlineBoardReasons.map(reason => <article key={reason.title} className="pb-info-card glass">
@@ -1044,8 +1048,8 @@ export const PlanbanPublicWebsite = ({
                 <span>{reason.copy}</span>
               </article>)}
           </div>
-          <a className="pb-button pb-online-signup" href={planbanSignInUrl}>Sign up for online boards</a>
-          <p className="pb-online-note">Your other boards stay on your computer. You can bring an online board back at any time.</p>
+          <a className="pb-button pb-online-signup" href={planbanSignInUrl}>Log in to online boards</a>
+          <p className="pb-online-note">New online accounts are closed. You can bring an online board back to your computer at any time.</p>
         </section>
 
         <section id="future" className="pb-future-full pb-band-neutral">

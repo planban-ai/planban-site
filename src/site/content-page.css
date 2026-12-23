@@ -69,6 +69,11 @@
     margin-top: 42px;
   }
 
+  /* Keep a linked heading clear of the floating menu. */
+  .pb-article-body [id] {
+    scroll-margin-top: 92px;
+  }
+
   .pb-article-body section {
     min-width: 0;
     border-top: 1px solid var(--pb-divider-line);
